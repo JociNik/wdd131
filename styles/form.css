@@ -15,16 +15,9 @@ label,
 legend,
 select,
 input,
-textarea {
+textarea,
+h1 {
     font-family: var(--primary-font);
-}
-
-p,
-label,
-legend,
-select,
-input,
-textarea {
     font-size: 16px;
 }
 
@@ -38,7 +31,7 @@ header {
     align-items: center;
 }
 
-header p {
+header h1 {
     color: rgb(255 255 255);
     font-size: 32px;
 }
@@ -54,11 +47,8 @@ header p {
 }
 
 .wf1 fieldset {
-    border: none;
-}
-
-.wf1 fieldset {
     margin: 18px 12px;
+    border: none;
 }
 
 .wf1 legend {
@@ -76,6 +66,7 @@ header p {
     border: 1px solid rgb(0 0 0 / 0.1);
     background-color: rgb(255 255 255);
     padding: 12px;
+    margin-top: 6px;
 }
 
 .wf1 .starRating {
@@ -109,6 +100,7 @@ header p {
     background-color: rgb(255 255 255);
     height: 44px;
     padding: 0 2%;
+    margin-top: 6px;
 }
 
 .wf1 .features {
@@ -134,6 +126,7 @@ header p {
     background-color: rgb(255 255 255);
     height: 120px;
     padding: 2%;
+    margin-top: 6px;
 }
 
 .wf1 input[type="text"] {
@@ -142,6 +135,7 @@ header p {
     background-color: rgb(255 255 255);
     height: 44px;
     padding: 0 2%;
+    margin-top: 6px;
 }
 
 .wf1 input[type="submit"] {

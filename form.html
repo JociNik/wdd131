@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WDD 131 – Form Page – Dalton Niklitschek</title>
-    <meta name="description" content="product review form page">
+    <title>WDD 131 – Product Review Form Page – Dalton Niklitschek</title>
+    <meta name="description" content="This page lets the user write a review for the product they bought.">
     <meta name="author" content="Dalton Niklitschek">
     <link rel="stylesheet" href="styles/form.css">
     <script src="scripts/form.js" defer></script>
@@ -20,29 +20,31 @@
 
 <body>
     <header>
-        <p>Product Review</p>
+        <h1>Product Review</h1>
     </header>
     <main>
         <form action="review.html" method="get" class="wf1">
             <fieldset>
-                <legend>Product Name</legend>
-                <select name="productName" id="productName" required>
-                    <option value="" selected disabled>Select a product...</option>
-                </select>
+                <label>Product Name <select name="productName" id="productName" required>
+                        <option value="" selected disabled>Select a product...</option>
+                    </select></label>
             </fieldset>
 
             <fieldset class="starRating">
                 <legend>Overall Rating</legend>
-                <label>&star;<input type="radio" name="rating" id="ratingOne" required></label>
-                <label>&star;&star;<input type="radio" name="rating" id="ratingTwo" required></label>
-                <label>&star;&star;&star;<input type="radio" name="rating" id="ratingThree" required></label>
-                <label>&star;&star;&star;&star;<input type="radio" name="rating" id="ratingFour" required></label>
-                <label>&star;&star;&star;&star;&star;<input type="radio" name="rating" id="ratingFive" required></label>
+                <label>&star;<input type="radio" name="rating" id="ratingOne" value="ratingOne" required></label>
+                <label>&star;&star;<input type="radio" name="rating" id="ratingTwo" value="ratingTwo" required></label>
+                <label>&star;&star;&star;<input type="radio" name="rating" id="ratingThree" value="ratingThree"
+                        required></label>
+                <label>&star;&star;&star;&star;<input type="radio" name="rating" id="ratingFour" value="ratingFour"
+                        required></label>
+                <label>&star;&star;&star;&star;&star;<input type="radio" name="rating" id="ratingFive"
+                        value="ratingFive" required></label>
             </fieldset>
 
             <fieldset>
-                <legend>Date of Installation</legend>
-                <input type="date" name="installationDate" id="installationDate" required>
+                <label>Date of Installation
+                    <input type="date" name="installationDate" id="installationDate" required></label>
             </fieldset>
 
             <fieldset class="features">
@@ -57,13 +59,13 @@
             </fieldset>
 
             <fieldset>
-                <legend>Written Review <span>(Optional)</span></legend>
-                <textarea name="review" id="review"></textarea>
+                <label>Written Review <span>(Optional)</span>
+                    <textarea name="review" id="review"></textarea></label>
             </fieldset>
 
             <fieldset>
-                <legend>Your Name <span>(Optional)</span></legend>
-                <input type="text" name="userName" id="userName">
+                <label>Your Name <span>(Optional)</span>
+                    <input type="text" name="userName" id="userName"></label>
             </fieldset>
 
             <input type="submit" value="Post Review">
