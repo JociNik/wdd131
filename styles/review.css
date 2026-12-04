@@ -1,0 +1,75 @@
+/* ----------- GENERAL STYLING ----------- */
+
+:root {
+    --primary-font: "Roboto", sans-serif;
+    --primary-color: rgb(23, 52, 124);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+p,
+h1 {
+    font-family: var(--primary-font);
+    font-size: 16px;
+}
+
+/* ----------- HEADER STYLING ----------- */
+
+header {
+    display: flex;
+    background-color: var(--primary-color);
+    min-height: 86px;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    color: rgb(255 255 255);
+    font-size: 32px;
+}
+
+/* ----------- MAIN STYLING ----------- */
+
+.thankyoucard {
+    width: 80vw;
+    max-width: 640px;
+    min-height: 300px;
+    padding: 20px;
+    background-color: rgb(213, 205, 213);
+    border: 1px solid rgb(0 0 0 / 0.1);
+    border-radius: 5px;
+    margin: 110px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.thankyoucard p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.thankyoucard #bigtext {
+    color: rgb(23, 51, 123);
+    font-weight: bold;
+    font-size: 36px;
+}
+
+/* ----------- FOOTER STYLING ----------- */
+
+footer {
+    display: flex;
+    height: 76px;
+    background-color: var(--primary-color);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p {
+    color: rgb(255 255 255);
+}

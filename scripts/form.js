@@ -35,12 +35,3 @@ products.forEach((product) => {
 
     select.append(productOption);
 });
-
-const form = document.querySelector(".wf1");
-
-form.addEventListener("submit", () => {
-    const key = "reviewsCompleted";
-    const count = Number(localStorage.getItem(key)) || 0;
-
-    localStorage.setItem(key, String(count + 1));
-})
