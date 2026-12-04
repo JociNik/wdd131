@@ -148,7 +148,12 @@ header h1 {
     font-weight: bold;
 }
 
-.wf1 span {
+.wf1 span.red {
+    font-size: 14px;
+    color: rgb(150, 0, 0);
+}
+
+.wf1 span.blue {
     font-size: 14px;
     color: rgb(23, 52, 124);
 }

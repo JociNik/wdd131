@@ -26,13 +26,13 @@
     <main>
         <form action="review.html" method="get" class="wf1">
             <fieldset>
-                <label>Product Name <select name="productName" id="productName" required>
+                <label>Product Name <span class="red">*</span> <select name="productName" id="productName" required>
                         <option value="" selected disabled>Select a product...</option>
                     </select></label>
             </fieldset>
 
             <fieldset class="starRating">
-                <legend>Overall Rating</legend>
+                <legend>Overall Rating <span class="red">*</span></legend>
                 <label>&star;<input type="radio" name="rating" id="ratingOne" value="ratingOne" required></label>
                 <label>&star;&star;<input type="radio" name="rating" id="ratingTwo" value="ratingTwo" required></label>
                 <label>&star;&star;&star;<input type="radio" name="rating" id="ratingThree" value="ratingThree"
@@ -44,7 +44,7 @@
             </fieldset>
 
             <fieldset>
-                <label>Date of Installation
+                <label>Date of Installation <span class="red">*</span>
                     <input type="date" name="installationDate" id="installationDate" required></label>
             </fieldset>
 
@@ -60,12 +60,12 @@
             </fieldset>
 
             <fieldset>
-                <label>Written Review <span>(Optional)</span>
+                <label>Written Review <span class="blue">(Optional)</span>
                     <textarea name="review" id="review"></textarea></label>
             </fieldset>
 
             <fieldset>
-                <label>Your Name <span>(Optional)</span>
+                <label>Your Name <span class="blue">(Optional)</span>
                     <input type="text" name="userName" id="userName"></label>
             </fieldset>
 
