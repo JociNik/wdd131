@@ -86,21 +86,53 @@ hardButton.addEventListener("click", () => {
     }));
 })
 
+
+const favoriteRoutes = new Set(JSON.parse(localStorage.getItem("myFavoriteRoutes") || "[]"));
 createRouteCard(routes);
 
 function createRouteCard(routesArray) {
-    main.querySelectorAll(".route-card").forEach((card) => card.remove());
+    routesContainer.innerHTML = "";
     routesArray.forEach((route) => {
         const card = document.createElement("section");
         card.classList.add("route-card");
 
         card.innerHTML = `
-        <p class="route-name">${route.routeName}<p>
+        <p class="route-name">${route.routeName}</p>
         <p><span>Difficulty:</span> ${route.difficulty}</p>
         <p><span>Age:</span> ${route.age}</p>
         <img src="${route.imageUrl}" alt="Route ${route.routeName}" loading="lazy">
         `;
 
         routesContainer.append(card);
+
+
+        const favoriteButton = document.createElement("button");
+        favoriteButton.classList.add("favorite-button");
+        favoriteButton.textContent = favoriteRoutes.has(route.routeName)
+            ? "Remove favorite"
+            : "Add favorite";
+
+        favoriteButton.addEventListener("click", () => {
+            if (favoriteRoutes.has(route.routeName)) {
+                favoriteRoutes.delete(route.routeName);
+                favoriteButton.textContent = "Add favorite";
+            } else {
+                favoriteRoutes.add(route.routeName);
+                favoriteButton.textContent = "Remove favorite";
+            }
+
+            localStorage.setItem("myFavoriteRoutes", JSON.stringify([...favoriteRoutes]));
+
+        });
+
+        card.append(favoriteButton)
     });
 }
+
+
+const favoritesButton = document.querySelector("#favoritesButton");
+
+favoritesButton.addEventListener("click", () => {
+    createRouteCard(routes.filter((route) => favoriteRoutes.has(route.routeName))
+    );
+});

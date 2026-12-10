@@ -11,7 +11,8 @@
 
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/base-large.css">
-    <link rel="stylesheet" href="styles/routes.css">
+    <link rel="stylesheet" href="styles/join.css">
+    <link rel="stylesheet" href="styles/join-large.css">
     <script src="scripts/navmenu.js" defer></script>
     <script src="scripts/getdates.js" defer></script>
 
@@ -36,6 +37,44 @@
         </nav>
     </header>
     <main>
+        <h1>Ready to join?</h1>
+        <form action="joined.html" method="get" class="wf1">
+            <fieldset>
+                <label>Your Name <span class="red">*</span>
+                    <input type="text" name="userName" id="userName" required></label>
+            </fieldset>
+
+            <fieldset>
+                <label>Your E-mail <span class="red">*</span>
+                    <input type="email" name="userEmail" id="userEmail" required></label>
+            </fieldset>
+
+            <fieldset class="experience">
+                <legend>What is your overall climbing experience? <span class="red">*</span></legend>
+                <label>No experience<input type="radio" name="previousExperience" id="no-experience"
+                        value="noExperience" required></label>
+                <label>Beginner<input type="radio" name="previousExperience" id="beginner" value="beginner"
+                        required></label>
+                <label>Intermediate<input type="radio" name="previousExperience" id="intermediate" value="intermediate"
+                        required></label>
+                <label>Advanced<input type="radio" name="previousExperience" id="advanced" value="advanced"
+                        required></label>
+            </fieldset>
+
+            <fieldset class="expectations">
+                <legend>What expectations do you have for the club?
+                    <em>(Check all that apply)</em>
+                </legend>
+                <label><input type="checkbox" name="beginnerFriendly" id="beginnerFriendly"
+                        value="beginnerFriendly">Beginner Friendly</label>
+                <label><input type="checkbox" name="challenging" id="challenging"
+                        value="challenging">Challenging</label>
+                <label><input type="checkbox" name="music" id="music" value="music">Good Background Music</label>
+                <label><input type="checkbox" name="looks" id="looks" value="looks">Visually Appealing</label>
+            </fieldset>
+
+            <input type="submit" value="Join club now">
+        </form>
     </main>
     <footer>
         <p>© <span id="currentyear"></span> Dalton Niklitschek | Argentina</p>

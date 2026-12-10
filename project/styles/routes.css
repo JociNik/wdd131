@@ -91,6 +91,12 @@ main h1 {
     margin: 10px;
 }
 
+.favorite-button {
+    padding: 1px;
+    font-size: 14px;
+    margin: 10px;
+}
+
 footer {
     display: flex;
     height: 76px;
