@@ -5,6 +5,10 @@
     --accent-color: rgb(107, 70, 44);
 }
 
+main {
+    max-width: 1000px;
+}
+
 .hero img {
     width: 100%;
     height: auto;

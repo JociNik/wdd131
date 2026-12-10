@@ -4,7 +4,7 @@
     --primary-font: "Roboto", sans-serif;
     --title-font: "Bungee", sans-serif;
     --primary-color: rgb(37, 24, 15);
-    --accent-color: rgb(107, 70, 44);
+    --accent-color: rgb(147, 107, 79);
 }
 
 * {
@@ -107,7 +107,6 @@ body {
 }
 
 main {
-    max-width: 1000px;
     min-height: 82vh;
     margin: 0 auto;
     padding-bottom: 20px;
