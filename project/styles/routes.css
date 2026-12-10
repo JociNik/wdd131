@@ -27,14 +27,13 @@ main {
 
 main h1 {
     border-top: 2px solid rgb(255 255 255);
-    font-family: var(--title-font);
     color: rgb(255 255 255);
-    grid-column: 1/-1;
-    padding: 16px 0px;
-    font-size: 24px;
     background-color: var(--primary-color);
     width: 100%;
     text-align: center;
+    font-family: var(--primary-font);
+    padding: 16px 0px;
+    font-size: 24px;
 }
 
 .routesContainer {
@@ -48,13 +47,6 @@ main h1 {
     justify-items: center;
     align-items: center;
     padding-bottom: 20px;
-}
-
-main h1 {
-    font-family: var(--primary-font);
-    grid-column: 1/-1;
-    padding: 16px 0px;
-    font-size: 24px;
 }
 
 .route-card {
@@ -95,17 +87,4 @@ main h1 {
     padding: 1px;
     font-size: 14px;
     margin: 10px;
-}
-
-footer {
-    display: flex;
-    height: 76px;
-    background-color: var(--primary-color);
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-footer p {
-    color: rgb(255 255 255);
 }

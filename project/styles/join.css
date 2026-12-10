@@ -44,14 +44,6 @@ h1 {
     margin: 6px 0px;
 }
 
-.wf1 select {
-    width: 100%;
-    border: 1px solid rgb(0 0 0 / 0.1);
-    background-color: rgb(255 255 255);
-    padding: 12px;
-    margin-top: 6px;
-}
-
 .wf1 .experience {
     display: grid;
     grid: auto auto / repeat(4, 1fr);
@@ -78,15 +70,6 @@ h1 {
     margin: 3px 0px;
 }
 
-.wf1 input[type="date"] {
-    width: 96%;
-    border: 1px solid rgb(0 0 0 / 0.1);
-    background-color: rgb(255 255 255);
-    height: 44px;
-    padding: 0 2%;
-    margin-top: 6px;
-}
-
 .wf1 .expectations {
     display: flex;
     flex-direction: column;
@@ -102,15 +85,6 @@ h1 {
     width: 25px;
     height: 25px;
     margin-right: 6px;
-}
-
-.wf1 textarea {
-    width: 96%;
-    border: 1px solid rgb(0 0 0 / 0.1);
-    background-color: rgb(255 255 255);
-    height: 120px;
-    padding: 2%;
-    margin-top: 6px;
 }
 
 .wf1 input[type="text"] {
@@ -144,9 +118,4 @@ h1 {
 .wf1 span.red {
     font-size: 14px;
     color: rgb(150, 0, 0);
-}
-
-.wf1 span.blue {
-    font-size: 14px;
-    color: rgb(23, 52, 124);
 }
