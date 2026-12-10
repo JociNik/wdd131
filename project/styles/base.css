@@ -1,0 +1,137 @@
+/* ----------- BASE STYLING ----------- */
+
+:root {
+    --primary-font: "Roboto", sans-serif;
+    --title-font: "Bungee", sans-serif;
+    --primary-color: rgb(37, 24, 15);
+    --accent-color: rgb(107, 70, 44);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: var(--primary-font);
+    font-size: 16px;
+}
+
+/* ----------- HEADER AND NAVMENU STYLING ----------- */
+
+header {
+    display: flex;
+    background-color: var(--primary-color);
+    min-height: 86px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+header nav {
+    background-color: var(--primary-color);
+    display: none;
+    justify-content: flex-end;
+    flex-direction: column;
+    width: 100%;
+}
+
+header nav.open {
+    align-items: center;
+}
+
+header nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: rgb(255 255 255);
+    font-size: 20px;
+    padding: 20px;
+    max-width: 50vw;
+}
+
+header nav a:hover {
+    text-decoration: overline;
+}
+
+nav.open {
+    display: flex;
+}
+
+#menu {
+    font-size: 40px;
+    border: 0;
+    background: none;
+    color: rgb(255 255 255);
+    position: absolute;
+    top: 12px;
+    right: 20px;
+}
+
+#menu::before {
+    content: "☰";
+}
+
+#menu.open::before {
+    content: "X";
+}
+
+#logo-section {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+#logo {
+    width: 100px;
+    margin-left: 20px;
+}
+
+#logo.open {
+    display: none;
+}
+
+#title {
+    font-family: var(--title-font);
+    color: rgb(255 255 255);
+    font-size: 32px;
+    margin-left: 10px;
+}
+
+#title.open {
+    display: none;
+}
+
+/* ----------- MAIN STYLING ----------- */
+
+body {
+    background-color: rgb(242, 239, 232);
+}
+
+main {
+    min-height: 82vh;
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+
+/* ----------- FOOTER STYLING ----------- */
+
+footer {
+    display: flex;
+    height: 76px;
+    background-color: var(--primary-color);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p,
+footer a {
+    color: rgb(255 255 255);
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
