@@ -107,6 +107,7 @@ body {
 }
 
 main {
+    max-width: 1000px;
     min-height: 82vh;
     margin: 0 auto;
     padding-bottom: 20px;

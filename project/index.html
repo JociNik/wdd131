@@ -37,8 +37,31 @@
     </header>
     <main>
         <section class="hero">
-            <img src="images/hero.jpg" alt="Man climbing indoors" loading="lazy">
+            <picture>
+                <source srcset="images/hero-large.jpg" media="(min-width: 750px)">
+                <img src="images/hero-small.jpg" alt="Man climbing indoors">
+            </picture>
         </section>
+        <article>
+            <h1>Level up your climbing at PEBBLES</h1>
+            <p>A welcoming club for climbers of all ages to learn and improve together!</p>
+            <a href="join.html">Join the club</a>
+        </article>
+        <article class="sessions-container">
+            <h2>Weekly Sessions</h2>
+            <div class="session-card">
+                <p class="session-title">Adults</p>
+                <p>Tuesday, 9AM-12PM</p>
+                <p>Wednesday, 9AM-12PM</p>
+                <p>Thursday, 6PM-10PM</p>
+            </div>
+            <div class="session-card">
+                <p class="session-title">Children</p>
+                <p>Monday, 9AM-12PM</p>
+                <p>Tuesday, 3PM-6PM</p>
+                <p>Wednesday, 3PM-6PM</p>
+            </div>
+        </article>
     </main>
     <footer>
         <p>© <span id="currentyear"></span> Dalton Niklitschek | Argentina</p>
