@@ -123,13 +123,14 @@ footer {
     align-items: center;
 }
 
-footer p,
-footer a {
+footer p {
     color: rgb(255 255 255);
 }
 
-footer a {
+footer a,
+footer a:visited {
     text-decoration: none;
+    color: rgb(191, 134, 94);
 }
 
 footer a:hover {

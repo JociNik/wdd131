@@ -1,3 +1,9 @@
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .filterMenu {
     display: flex;
     height: 40px;
@@ -17,4 +23,83 @@
 
 .filterMenu a:hover {
     text-decoration: overline;
+}
+
+main h1 {
+    border-top: 2px solid rgb(255 255 255);
+    font-family: var(--title-font);
+    color: rgb(255 255 255);
+    grid-column: 1/-1;
+    padding: 16px 0px;
+    font-size: 24px;
+    background-color: var(--primary-color);
+    width: 100%;
+    text-align: center;
+}
+
+.routesContainer {
+    display: grid;
+    max-width: 800px;
+    margin: 0 auto;
+    grid: 1fr / 1fr;
+    column-gap: 10px;
+    align-self: center;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+main h1 {
+    font-family: var(--primary-font);
+    grid-column: 1/-1;
+    padding: 16px 0px;
+    font-size: 24px;
+}
+
+.route-card {
+    min-height: 278px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 15px;
+    background-color: rgb(210, 195, 184);
+    border: 1px solid rgb(0 0 0 / 0.1)
+}
+
+.route-card img {
+    max-width: 250px;
+    margin: 15px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.87);
+}
+
+.route-card p {
+    max-width: 290px;
+    font-size: 13px;
+}
+
+.route-card p span {
+    font-size: 12px;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.route-card .route-name {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+footer {
+    display: flex;
+    height: 76px;
+    background-color: var(--primary-color);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p {
+    color: rgb(255 255 255);
 }
